@@ -1,0 +1,5 @@
+kivy
+httpx
+python-dotenv
+pydantic
+pytest
